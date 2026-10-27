@@ -17,7 +17,7 @@ author_profile: true
 
 - <b>Boskovic, K.</b> & Barner, D. (under review). Children predict physical, social, and psychological traits from perceived age <a href="https://osf.io/preprints/psyarxiv/7ws82_v1" target="_blank">[psyarxiv]</a>
 
-- <b>Boskovic, K.</b> & Barner, D. (in prep). Children's quantification of time: A case study of the comparative "more"
+- <b>Boskovic, K.</b> & Barner, D. (under review). Children's quantification of time: A case study of the comparative "more" <a href="https://osf.io/preprints/psyarxiv/jxrfw_v1" target="_blank">[psyarxiv]</a>
 
 - <b>Boskovic, K.</b> & Barner, D. (in prep). Young children’s labeling of emotions from desire fulfillment for self and other
 
